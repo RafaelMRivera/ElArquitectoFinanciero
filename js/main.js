@@ -358,7 +358,7 @@ document.addEventListener('click',function(e){
 });
 function initLenis(){
   if(reduce||!window.Lenis)return;
-  lenis=new Lenis({lerp:.07,wheelMultiplier:1.1,smoothWheel:true,syncTouch:false,autoRaf:true});
+  lenis=new Lenis({lerp:.07,wheelMultiplier:1.1,smoothWheel:true,syncTouch:false,autoRaf:true});window.__lenis=lenis;
 }
 if(document.readyState==='complete')initLenis();else document.addEventListener('DOMContentLoaded',initLenis);
 
@@ -408,7 +408,7 @@ if(document.readyState==='complete')initLenis();else document.addEventListener('
 (function(){
   var d=document,$$=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
   if(!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline','view()')))return;
-  var map=[['top','Inicio'],['servicios','Servicios'],['metodo','Método D-E-E-P'],['obtienes','Lo que obtienes'],['autodiagnostico','Autodiagnóstico'],['finanzas-personales','Finanzas personales'],['academia','Academia'],['sobre-rafael','Sobre Rafael'],['preguntas','Preguntas']];
+  var map=[['top','Inicio'],['servicios','Servicios'],['metodo','Método D-E-E-P'],['por-que','Por qué IBCS'],['reflexion','Tu decisión'],['obtienes','Lo que recibes'],['tablero','Tablero'],['academia','Academia'],['sobre-rafael','Sobre Rafael'],['preguntas','Preguntas']];
   var rail=d.getElementById('rail');if(!rail)return;
   var links={},html='';
   map.forEach(function(m){if(d.getElementById(m[0]))html+='<a href="#'+m[0]+'" data-id="'+m[0]+'" aria-label="'+m[1]+'"><span>'+m[1]+'</span></a>'});
