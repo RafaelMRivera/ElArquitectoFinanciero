@@ -1187,3 +1187,10 @@ a.ev-link:focus-visible{outline:2px solid var(--mint);outline-offset:3px}
 .ley.svc-head .wrap{display:block}
 .ley.svc-head h2{max-width:20ch;margin:0 0 16px}
 .ley.svc-head p{max-width:74ch;margin-top:0}
+
+.ley .queda{margin:0 0 14px}
+.ley .queda b{display:block;margin-bottom:6px}
+.ley .queda ul{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.ley .queda li{position:relative;padding-left:26px;max-width:74ch}
+.ley .queda li::before{content:"✓";position:absolute;left:0;top:0;font-weight:800;color:#7BE0A0}
+.ley:not(.alt) .queda li::before{color:#fff}
