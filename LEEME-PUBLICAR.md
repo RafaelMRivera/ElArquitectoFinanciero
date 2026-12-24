@@ -10,6 +10,12 @@ Contenido de la carpeta (todo va junto, en la raíz del sitio):
 | `css/styles.css` | Todo el diseño, organizado por capas de Atomic Design (ver abajo) |
 | `js/main.js` | Gráficas, animaciones y navegación. El sitio se lee y los enlaces funcionan sin él |
 | `assets/images/` | Logotipos y foto de Rafael |
+| `css/nuevo.css` | Estilos del rediseño de aplicativos (FinCash, HipoRiver, figuras) |
+| `js/nuevo.js` | Animaciones y simulaciones del rediseño. Se carga después de `main.js`, `ibcs.js` y Lenis |
+| `assets/images/pau.webp` | Pau, la asistente que aparece en FinCash |
+| `assets/images/icono-fincash.webp` | Ícono de FinCash (menú) |
+| `assets/images/icono-hiporiver.webp` | Ícono de HipoRiver (menú) |
+| `assets/images/hiporiver-logo-ajustado.webp` | Logotipo de HipoRiver |
 | `assets/og.jpg` | Imagen que aparece al compartir el enlace en WhatsApp, LinkedIn, etc. |
 | `assets/apple-touch-icon.png`, `assets/favicon-32.png`, `favicon.ico` | Íconos del sitio |
 | `robots.txt`, `sitemap.xml` | Para Google |

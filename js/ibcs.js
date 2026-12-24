@@ -131,7 +131,7 @@ function flujo(){const a=pl('ac'),r=pl(R),W=980,ttl=`vs ${RN()}`;
  node('ing','INGRESOS ①',1,'#04210F');node('ub','UTILIDAD BRUTA'+share(a.ub),1,'#0A5C36');node('cd','COSTO DIRECTO ②',-1,'#C94F4F');node('ci','COSTO INDIRECTO',-1,'#C94F4F');
  node('uo','UTILIDAD OPERATIVA'+share(a.uo),1,'#0A5C36');node('ga','GASTOS ADMÓN. ③',-1,'#C94F4F');node('ug','UTILIDAD GERENCIAL'+share(a.ug),1,'#0A5C36');
  node('og','OTROS GASTOS',-1,'#C94F4F','r');node('it','INTERESES',-1,'#C94F4F','r');node('oi','OTROS INGRESOS',1,'#14A35C','l');
- $('sk').innerHTML=`<svg class="sk" viewBox="0 0 ${W} ${H}" role="img" aria-label="Flujo del estado de resultado de los ingresos a la utilidad gerencial">${out}<g transform="translate(311 56)"><rect x="-42" y="-19" width="84" height="38" rx="19" fill="#04210F"/><image href="/assets/images/fincash-logo.png" x="-35" y="-14" width="70" height="28"/></g></svg>`;
+ $('sk').innerHTML=`<svg class="sk" viewBox="0 0 ${W} ${H}" role="img" aria-label="Flujo del estado de resultado de los ingresos a la utilidad gerencial">${out}<g transform="translate(311 56)"><rect x="-42" y="-19" width="84" height="38" rx="19" fill="#04210F"/><image href="/assets/images/logo-icon.png" x="-22" y="-14" width="44" height="28"/></g></svg>`;
  $('nt').innerHTML=[['①','Ingresos','ing',1],['②','Costo directo','cd',-1],['③','Gastos administrativos','ga',-1]].map(([m,nm,key,s])=>{const d=a[key]-r[key];return `<li>${m} <b>${nm}:</b> ${money(a[key])} frente a ${money(r[key])} de ${rl()} (${pct(rel(a[key],r[key]))}); <span class="${cls(d,s)}">${good(d,s)?'suma':'resta'} ${money(Math.abs(d))}</span> a la utilidad gerencial.</li>`}).join('')+`<li class="mut">Ancho de cada cinta proporcional a la cifra · % junto al nombre = margen sobre ingresos · ▲▼ = variación ${ttl}, verde favorable y rojo desfavorable.</li>`}
 function txt(x,y,anchor,name,v,d,q,s){return `<g text-anchor="${anchor}"><text x="${x}" y="${y}" style="font-size:10.5px;fill:#5A6B61;font-weight:700">${name}</text><text x="${x}" y="${y+13}" style="font-weight:800">${money(v)}</text><text x="${x}" y="${y+25}" style="font-size:10.5px;fill:${good(d,s)?'#008F00':'#C80000'}">${arr(d)} ${dm(d)} · ${pct(q)}</text></g>`}
 function portada(){const m=M.map((_,i)=>i),a=pl('ac',m,ALL),p=pl('pl',m,ALL),y=pl('py',m,ALL);
@@ -145,7 +145,7 @@ function portada(){const m=M.map((_,i)=>i),a=pl('ac',m,ALL),p=pl('pl',m,ALL),y=p
   return `<div class="c" data-i="${i}">${el('',u?z:z-h,h,47,6,`background:${c}`)}${el('dot',(u?z+h:z-h)-3,6,50,0,`width:6px;margin-left:-3px;background:${fc?hatch(c):c}`)}${txt('',u?z+h+4:z-h-15,pct(q).replace(' %',' %'),'#333')}</div>`}).join('');
  const cols=MM.map((_,i)=>{const fc=i>=10,v=V[i],w=W[i],d=D[i],hv=v*k,c=d<0?'var(--bad)':'var(--ok)';
   return `<div class="c" data-i="${i}" data-tip="${TP(MMF[i]+(fc?'':' 2026'),[[fc?'FC':'AC',money(v)],['PL'+(fc?' (supuesto)':''),money(w)],...(fc?[]:[['PY',money(Y[i])]]),['ΔPL',dm(d)+' · '+pct(Q[i]),cls(d)]])}">`
-   +(fc?el('s-pl',0,w*k,6,60,grow(i)):el('py',Math.max(0,Y[i]*k-4),8,4,0,'width:0'))
+   +(fc?el('s-pl',0,w*k,6,60,grow(i)):el('s-py',0,Y[i]*k,0,70,grow(i)))
    +el(fc?'s-fc':'s-ac',0,hv,fc?22:12,fc?66:76,grow(i))
    +el('',Math.min(v,w)*k,Math.abs(d)*k,fc?46:44,44,`background:${fc?hatch(c):c};z-index:2;animation:fade .4s ${i*70+600}ms both`)
    +txt(fc?'in fcl':'in',hv/2-6,money(v),fc?'#111A15':'#fff',fc?26:12,fc?58:76)
@@ -153,7 +153,7 @@ function portada(){const m=M.map((_,i)=>i),a=pl('ac',m,ALL),p=pl('pl',m,ALL),y=p
  $('mg').innerHTML=`<p class="mt">${no} de 10 meses no cumplen el plan; ene–oct ${pct(rel(sum(A),sum(B)))} (${dm(dT)})</p><p class="mw">Empresa de referencia · Todas las sedes<b>Ingresos en $M</b>ene–oct 2026 · AC vs PL y PY · FC nov–dic vs PL</p>
  <div class="ml">ΔPL %</div><div class="g12 pins" style="height:60px"><span class="eje" style="bottom:28px"></span>${pins}</div>
  <div class="ml">AC y ΔPL · M = millones, K = miles</div><div class="g12" style="height:${H}px;border-bottom:1.5px solid #111A15">${cols}</div><div class="spl g12">${MM.map(x=>`<span>${x}</span>`).join('')}</div>
- <div class="ley"><span><i class="s-ac"></i>AC real</span><span><i class="s-pl"></i>PL plan</span><span><i class="py"></i>PY año anterior</span><span><i class="s-fc"></i>FC pronóstico</span><span><i style="background:var(--ok)"></i>Cumple</span><span><i style="background:var(--bad)"></i>No cumple</span></div>
+ <div class="ley"><span><i class="s-ac"></i>AC real</span><span><i class="s-pl"></i>PL plan</span><span><i class="s-py"></i>PY año anterior</span><span><i class="s-fc"></i>FC pronóstico</span><span><i style="background:var(--ok)"></i>Cumple</span><span><i style="background:var(--bad)"></i>No cumple</span></div>
  <div style="font-size:10px;color:var(--mut);margin-top:4px">Cifras ilustrativas. FC: promedio real de ago–oct. PL de nov–dic: supuesto.</div>`;
  }
 function all(){kpis();flujo();cascada();mensual();lectura();tabla();sedes();enh()}

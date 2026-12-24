@@ -205,10 +205,10 @@ if(!hasST||!hasVT){
   var nav=$('.nav');if(!nav)return;
   var links=$$('a',nav),ind=$('.nav-ind',nav),by={};
   links.forEach(function(a){by[a.getAttribute('href').slice(1)]=a});
-  var owner={'servicios':'servicios','metodo':'servicios','obtienes':'servicios','banner-asesoria':'servicios','banner-ley-546':'servicios','banner-ley-insolvencia':'servicios','academia':'academia','sobre-rafael':'sobre-rafael'};
+  var owner={'por-que':'por-que','reflexion':'por-que','obtienes':'por-que','tablero':'por-que','banner-asesoria':'servicios','banner-normas':'servicios','banner-ley-546':'servicios','banner-ley-insolvencia':'servicios','fincash':'fincash','hiporiver':'hiporiver','metodo':'metodo','academia':'academia','sobre-rafael':'sobre-rafael'};
   var active=null;
   function place(a){
-    if(!a||!ind){if(ind)ind.style.opacity=0;return}
+    if(a&&a.closest('.mapps'))a=a.closest('.apps');if(!a||!ind){if(ind)ind.style.opacity=0;return}
     var nr=nav.getBoundingClientRect(),r=a.getBoundingClientRect();
     ind.style.opacity=1;ind.style.transform='translateX('+(r.left-nr.left+14).toFixed(1)+'px) scaleX('+((r.width-28)/100).toFixed(4)+')';
   }
@@ -217,7 +217,7 @@ if(!hasST||!hasVT){
     links.forEach(function(l){if(l===a)l.setAttribute('aria-current','true');else l.removeAttribute('aria-current')});
     place(a);
   }
-  var secs=$$('main>section[id]');
+  var secs=$$('main>section[id],main>.ibh[id],#servicios>section[id]');
   var ob=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)set(owner[e.target.id]||null)})},{rootMargin:'-45% 0px -54% 0px'});
   secs.forEach(function(s){ob.observe(s)});
   if(fine){
@@ -262,27 +262,6 @@ if(!hasST||!hasVT){
     if(h.closest('.hero'))return;var idx={n:0};walk(h,false,idx);h.setAttribute('data-split','');
     if(!/^\s*$/.test(h.textContent)){ob2.observe(h)}
   });
-})();
-
-/* ---- método D-E-E-P: etapa activa al cruzar el centro (IntersectionObserver) ---- */
-(function(){
-  var pasos=$$('.paso');if(!pasos.length)return;
-  var wrap=$('#pasos'),pNum=$('#pNum'),pSmall=$('#pSmall'),pTitle=$('#pTitle'),pBar=$('#pBar'),pPhase=$('#pPhase'),dcd=$$('#decidir b'),last=-1;
-  function swap(el){if(reduce||!el||!el.animate)return;el.animate([{opacity:0,transform:'translate3d(0,8px,0)'},{opacity:1,transform:'none'}],{duration:400,easing:'cubic-bezier(.22,1,.36,1)'})}
-  function setActive(best){
-    if(best===last||best<0)return;last=best;
-    pasos.forEach(function(p,i){p.classList.toggle('on',i===best);p.classList.toggle('past',i<best)});
-    var fi=parseInt(pasos[best].getAttribute('data-f'),10);
-    pNum.textContent=pasos[best].getAttribute('data-l');pSmall.textContent=' · etapa '+(best+1)+' de '+pasos.length;
-    pTitle.textContent=$('h3',pasos[best]).textContent;if(pPhase)pPhase.textContent=pasos[best].getAttribute('data-ph');
-    dcd.forEach(function(b,i){b.classList.toggle('cur',i===fi);b.classList.toggle('ok',i<fi)});
-    pBar.style.transform='scaleX('+((best+1)/pasos.length)+')';
-    if(wrap)wrap.style.setProperty('--pp',clamp((pasos[best].offsetTop+28)/(wrap.offsetHeight-28),0,1).toFixed(3));
-    swap(pNum);swap(pTitle);swap(pPhase);
-  }
-  setActive(0);
-  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)setActive(pasos.indexOf(e.target))})},{rootMargin:'-50% 0px -50% 0px'});
-  pasos.forEach(function(p){o.observe(p)});
 })();
 
 /* ---- coreografía del hero con el mouse (resortes suaves) ---- */
@@ -408,7 +387,7 @@ if(document.readyState==='complete')initLenis();else document.addEventListener('
 (function(){
   var d=document,$$=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
   if(!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline','view()')))return;
-  var map=[['top','Inicio'],['servicios','Servicios'],['metodo','Método D-E-E-P'],['por-que','Por qué IBCS'],['reflexion','Tu decisión'],['obtienes','Lo que recibes'],['tablero','Tablero'],['academia','Academia'],['sobre-rafael','Sobre Rafael'],['preguntas','Preguntas']];
+  var map=[['top','Inicio'],['por-que','Por qué IBCS'],['reflexion','Tu decisión'],['obtienes','Lo que recibes'],['tablero','Tablero'],['servicios','Servicios'],['fincash','FinCash'],['hiporiver','HipoRiver'],['metodo','Método D-E-E-P'],['academia','Academia'],['sobre-rafael','Sobre Rafael'],['preguntas','Preguntas']];
   var rail=d.getElementById('rail');if(!rail)return;
   var links={},html='';
   map.forEach(function(m){if(d.getElementById(m[0]))html+='<a href="#'+m[0]+'" data-id="'+m[0]+'" aria-label="'+m[1]+'"><span>'+m[1]+'</span></a>'});
