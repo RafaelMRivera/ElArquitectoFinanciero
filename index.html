@@ -1,10 +1,10 @@
 <!doctype html>
-<html lang="es-CO">
+<html lang="es-CO" data-pau="/assets/images/pau.webp" data-hr="/assets/images/hiporiver-logo-ajustado.webp">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Arquitecto Financiero | Método DEEP para PYMEs en Colombia</title>
-<meta name="description" content="Ves con claridad tu caja, tu margen y tu cartera con el Método DEEP: modelo financiero propio y Tablero de Control en Power BI para tu PYME en Colombia.">
+<title>Arquitecto Financiero | Informes IBCS que se entienden a la primera</title>
+<meta name="description" content="Te ayudo a que real, plan y año anterior se lean igual en cada página, con la notación IBCS: ves la desviación, entiendes la causa y decides a tiempo.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="author" content="Rafael Mauricio Rivera Álvarez">
 <meta name="theme-color" content="#04210f">
@@ -18,8 +18,8 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="es_CO">
 <meta property="og:site_name" content="Arquitecto Financiero">
-<meta property="og:title" content="¿Tu PYME vende más, pero la caja sigue sin alcanzar?">
-<meta property="og:description" content="Método DEEP: te acompaño a ver con claridad tu caja y tu margen, con un modelo financiero propio y un Tablero de Control en Power BI.">
+<meta property="og:title" content="Tu próxima decisión saldrá de un informe. ¿El tuyo se entiende a la primera?">
+<meta property="og:description" content="Te ayudo a que real, plan y año anterior se lean igual en cada página, con la notación IBCS: ves la desviación, entiendes la causa y decides a tiempo.">
 <meta property="og:url" content="https://elarquitectofinanciero.com/">
 <meta property="og:image" content="https://elarquitectofinanciero.com/assets/images/FotoArquitecto.jpeg">
 <meta property="og:image:type" content="image/jpeg">
@@ -27,19 +27,15 @@
 <meta property="og:image:height" content="1254">
 <meta property="og:image:alt" content="Rafael Mauricio Rivera Álvarez, Arquitecto Financiero">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="¿Tu PYME vende más, pero la caja sigue sin alcanzar?">
-<meta name="twitter:description" content="Método DEEP: te acompaño a ver con claridad tu caja y tu margen, con un modelo financiero propio y un Tablero de Control en Power BI.">
+<meta name="twitter:title" content="Tu próxima decisión saldrá de un informe. ¿El tuyo se entiende a la primera?">
+<meta name="twitter:description" content="Te ayudo a que real, plan y año anterior se lean igual en cada página, con la notación IBCS: ves la desviación, entiendes la causa y decides a tiempo.">
 <meta name="twitter:image" content="https://elarquitectofinanciero.com/assets/images/FotoArquitecto.jpeg">
 <meta name="twitter:image:alt" content="Rafael Mauricio Rivera Álvarez, Arquitecto Financiero">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preconnect" href="https://unpkg.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <!-- Firebase Analytics (Google Analytics 4) -->
 <script type="module">
-  import { initializeApp } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js";
-  import { getAnalytics } from "https://www.gstatic.com/firebasejs/11.0.2/firebase-analytics.js";
-
+if(/(^|\.)elarquitectofinanciero\.com$/.test(location.hostname)){
+  const { initializeApp } = await import("https://www.gstatic.com/firebasejs/11.0.2/firebase-app.js");
+  const { getAnalytics } = await import("https://www.gstatic.com/firebasejs/11.0.2/firebase-analytics.js");
   const firebaseConfig = {
     apiKey: "AIzaSyAD-Yu6vZNxuTGzCfvHvUI4koVL_i06HV0",
     authDomain: "simulador-creditos-en-pesos.firebaseapp.com",
@@ -49,9 +45,8 @@
     appId: "1:543532273150:web:a9e4b196729ae3f71844af",
     measurementId: "G-B5MM8L08G1"
   };
-
-  const app = initializeApp(firebaseConfig);
-  getAnalytics(app);
+  getAnalytics(initializeApp(firebaseConfig));
+}
 </script>
 <script>document.documentElement.classList.add('js');try{if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&!sessionStorage.getItem('afi')){document.documentElement.classList.add('intro');sessionStorage.setItem('afi','1')}}catch(e){}</script>
 <script type="application/ld+json">
@@ -63,7 +58,7 @@
   "url": "https://elarquitectofinanciero.com/",
   "image": "https://elarquitectofinanciero.com/assets/og.jpg",
   "logo": "https://elarquitectofinanciero.com/assets/apple-touch-icon.png",
-  "description": "Planeación financiera para PYMEs colombianas: modelo financiero propio y Tablero de Control en Power BI.",
+  "description": "Te ayudo a que real, plan y año anterior se lean igual en cada página, con la notación IBCS: ves la desviación, entiendes la causa y decides a tiempo.",
   "telephone": "+57 311 599 8747",
   "areaServed": {
     "@type": "Country",
@@ -96,7 +91,7 @@
           "@type": "Service",
           "name": "Método D-E-E-P para PYMEs",
           "description": "Modelo financiero propio y Tablero de Control en Power BI con los datos reales de tu empresa.",
-          "url": "https://elarquitectofinanciero.com/#diagnostico-empresarial"
+          "url": "https://elarquitectofinanciero.com/#metodo"
         }
       },
       {
@@ -114,7 +109,7 @@
           "@type": "Service",
           "name": "Asesoría financiera personal",
           "description": "Asesoría para personas naturales: asalariados, independientes y pensionados.",
-          "url": "https://elarquitectofinanciero.com/#asesoria-financiera"
+          "url": "https://elarquitectofinanciero.com/#banner-asesoria"
         }
       },
       {
@@ -122,7 +117,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Crédito Hipotecario",
-          "url": "https://elarquitectofinanciero.com/#ley-546"
+          "url": "https://elarquitectofinanciero.com/#banner-ley-546"
         }
       },
       {
@@ -130,7 +125,7 @@
         "itemOffered": {
           "@type": "Service",
           "name": "Revisión de deudas (Ley de Insolvencia)",
-          "url": "https://elarquitectofinanciero.com/#ley-insolvencia"
+          "url": "https://elarquitectofinanciero.com/#banner-ley-insolvencia"
         }
       }
     ]
@@ -225,10 +220,18 @@
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://unpkg.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/css/styles.css?v=23">
-<link rel="preload" href="/css/ibcs.css?v=18" as="style">
-<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.26/dist/lenis.css" integrity="sha384-gvLq/iOMNnPchdosgVym5huSVkKipHCQaqSw2Eg0V52Mzmlf169ZOsXcNc2cNu8x" crossorigin="anonymous"><script src="/js/main.js?v=16" defer></script><script src="/js/ibcs.js?v=11" defer></script>
+<link rel="stylesheet" href="/css/nuevo.css?v=1">
+<link rel="preload" href="/css/ibcs.css?v=19" as="style">
+<link rel="stylesheet" href="https://unpkg.com/lenis@1.3.26/dist/lenis.css" integrity="sha384-gvLq/iOMNnPchdosgVym5huSVkKipHCQaqSw2Eg0V52Mzmlf169ZOsXcNc2cNu8x" crossorigin="anonymous">
+<script src="/js/main.js?v=17" defer></script>
+<script src="/js/ibcs.js?v=12" defer></script>
 <script src="https://unpkg.com/lenis@1.3.26/dist/lenis.min.js" integrity="sha384-jqpi9VmOdhyLoLURgjCn7EpnG9BbnHW57ibIZoeaIU+erWDH3k8fQQg0xH2ySjnw" crossorigin="anonymous" defer></script>
+<script src="/js/nuevo.js?v=2" defer></script>
 </head>
 <body>
 <div class="intro-panel" id="intro" aria-hidden="true"><img alt="" width="150" height="91"></div>
@@ -260,12 +263,18 @@
       <img class="logo-ic" src="/assets/images/logo-icon.png" alt="" width="46" height="28">
       <span>Arquitecto Financiero</span>
     </a>
-    <nav class="nav" aria-label="Principal">
+    <nav class="nav" id="nav" aria-label="Principal">
+      <a href="#por-que">Por qué IBCS</a>
       <a href="#servicios">Servicios</a>
+      <div class="apps"><button type="button" id="bApps" aria-expanded="false" aria-controls="mApps">Aplicativos <svg viewBox="0 0 12 8" width="11" height="8" aria-hidden="true"><path d="M1 1.5l5 5 5-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+        <div class="mapps" id="mApps"><a href="#fincash"><img src="/assets/images/icono-fincash.webp" alt="" width="46" height="46"><span>FinCash<small>Finanzas personales</small></span></a><a href="#hiporiver"><img src="/assets/images/icono-hiporiver.webp" alt="" width="46" height="46"><span>HipoRiver<small>Crédito hipotecario</small></span></a></div></div>
+      <a href="#metodo">Método</a>
       <a href="#academia">Academia</a>
-      <a href="#sobre-rafael">Sobre el Arquitecto Financiero</a>
+      <a href="#sobre-rafael">Sobre Rafael</a>
       <i class="nav-ind" aria-hidden="true"></i>
     </nav>
+    <a class="btn btn-em btn-sm cta-b" href="https://wa.me/573115998747?text=Hola+Rafael,+quiero+implementar+informes+con+la+norma+internacional+de+comunicaci%C3%B3n+empresarial" target="_blank" rel="noopener">Quiero mis informes así</a>
+    <button class="bmenu" id="bMenu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menú"><svg viewBox="0 0 20 20" width="20" height="20" aria-hidden="true"><path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
   </div>
 </header>
 
@@ -297,7 +306,7 @@
     </div>
 
     <div class="hero-visual" id="hv">
-<div class="ibh ibm"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=18">
+<div class="ibh ibm"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=19">
 <div class="mock"><b>Reporte accionable</b><div class="mk" id="mk"></div><div id="mg"></div></div>
 </template></div>
     </div>
@@ -311,6 +320,7 @@
         <div class="ev"><svg class="ev-ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V13M10 21V9M16 21V5M2.5 21h19M17 2l3 3-3 3"/></svg><span class="num" data-to="6" data-pre="+" data-suf="%">+6%</span><span class="t">EBITDA</span></div>
         <a class="ev ev-link" href="https://www.tiktok.com/@rafaelmrivera" target="_blank" rel="noopener" aria-label="Seguir a @rafaelmrivera en TikTok (47.700 seguidores)"><svg class="ev-ic" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 4.8a3.5 3.5 0 010 6.4M18 14.5c2.2.8 3.5 2.6 3.5 5.5"/></svg><span class="num" data-to="47700" data-dec="0">47.700</span><span class="t">seguidores en TikTok</span></a>
       </div>
+      <p class="ev-nota">Resultados de la experiencia corporativa de Rafael Mauricio Rivera Álvarez; no garantizan resultados futuros.</p>
     </div>
   </div>
 </section>
@@ -327,7 +337,7 @@
 </div>
 
 <!-- 2. POR QUÉ IBCS -->
-<div class="ibh " id="por-que"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=18">
+<div class="ibh " id="por-que"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=19">
 <section class="blk wh"><div class="w"><p class="lbl">— El impacto en la decisión</p>
 <div class="hd"><h2>Más datos no son más claridad: usa un <em>lenguaje visual coherente</em></h2><div><p class="lead">Cuando tu empresa crece, crecen las sedes, los equipos y los informes, y con la IA crecerán más. Sin un estándar aparecen los malentendidos, las lecturas equivocadas y, al final, las malas decisiones. Un lenguaje visual coherente es un acuerdo simple: lo que significa lo mismo se dibuja igual. Así la reunión deja de discutir cómo leer el informe y pasa a discutir qué hacer con lo que muestra.</p></div></div>
 <p class="paso">El reto &nbsp;→&nbsp; La prueba</p>
@@ -351,11 +361,11 @@
 <div class="bx regla"><div><h3 id="r-t"></h3><p id="r-d"></p><p class="tuyo"><b>En tu empresa</b><span id="r-e"></span></p><a class="btn" id="r-a" href="#t4">Verlo en el tablero →</a></div><div class="dscr"><div id="r-g"></div></div></div></div></section>
 </template></div>
 <!-- 3. REFLEXIÓN -->
-<div class="ibh " id="reflexion"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=18">
+<div class="ibh " id="reflexion"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=19">
 <section class="blk dk diag" data-k="ibcs"><div class="w"><p class="lbl">— Tu decisión · Norma IBCS</p><div class="hd"><h2>¿Dónde está parada tu empresa <em>con la norma IBCS?</em></h2><div><p class="lead">IBCS (International Business Communication Standards), base de la ISO 24896:2026, define cómo debe comunicar un informe para que la gerencia decida sin descifrarlo. Ubícate en dos ejes: qué tanto la aplicas y qué resultado te está dando.</p></div></div><div class="ejes"><div class="col rv"><h3>Eje 1 · Adopción de la norma</h3><p class="hint">Marca el nivel más alto que ya se cumple de forma habitual.</p><label class="op"><input type="radio" name="lvibcs" id="ibcsr1" value="1"><span><b>1. Cada quien a su manera</b><small>Cada área elige sus colores, gráficos y títulos.</small></span></label><label class="op"><input type="radio" name="lvibcs" id="ibcsr2" value="2"><span><b>2. Plantilla común</b><small>Los informes se parecen, pero los signos no significan lo mismo en todos.</small></span></label><label class="op"><input type="radio" name="lvibcs" id="ibcsr3" value="3"><span><b>3. Notación unificada</b><small>Real, plan, año anterior y pronóstico se dibujan siempre igual.</small></span></label><label class="op"><input type="radio" name="lvibcs" id="ibcsr4" value="4"><span><b>4. Mensaje primero</b><small>Cada página abre con su conclusión y muestra la desviación.</small></span></label><label class="op"><input type="radio" name="lvibcs" id="ibcsr5" value="5"><span><b>5. Modelo semántico gobernado</b><small>Cada indicador se define una vez y se calcula igual en toda la empresa.</small></span></label><label class="op"><input type="radio" name="lvibcs" id="ibcsr6" value="6"><span><b>6. Norma en la rutina de decisión</b><small>Los comités deciden sobre informes IBCS y hacen seguimiento.</small></span></label></div><div class="col rv"><h3>Eje 2 · Resultados en la decisión</h3><p class="hint">Marca solo lo que puedas demostrar.</p><label class="op"><input type="checkbox" name="hitibcs" id="ibcsc1" value="1"><span>La gerencia entiende el informe en menos de un minuto, sin que alguien lo explique.</span></label><label class="op"><input type="checkbox" name="hitibcs" id="ibcsc2" value="2"><span>Hay una sola cifra por indicador: ya no se discute cuál es la correcta.</span></label><label class="op"><input type="checkbox" name="hitibcs" id="ibcsc3" value="3"><span>Se señala en segundos qué rubro, sede y mes explican la desviación.</span></label><label class="op"><input type="checkbox" name="hitibcs" id="ibcsc4" value="4"><span>El equipo dedica menos horas a armar y aclarar informes, y lo tiene medido.</span></label><label class="op"><input type="checkbox" name="hitibcs" id="ibcsc5" value="5"><span>Cada reunión termina con una decisión, un responsable y una fecha.</span></label></div></div><div class="lec" aria-live="polite"><div><p class="rft">Tu lectura</p><p class="nums"><em class="nl">–</em> de 6 en adopción<br><em class="nr">0</em> de 5 en resultados</p></div><div><p class="msg">Marca tu nivel de adopción para ver la lectura.</p><p class="fine2">Es una guía para conversar, no una certificación ni una comparación con otras empresas.</p></div><div><a class="btn" href="https://wa.me/573115998747?text=Hola+Rafael,+quiero+revisar+mi+resultado+del+autodiagn%C3%B3stico+de+la+norma+IBCS." target="_blank" rel="noopener">Quiero revisar mi resultado →</a></div></div></div></section>
 </template></div>
 <!-- 4. LO QUE RECIBES -->
-<div class="ibh " id="obtienes"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=18">
+<div class="ibh " id="obtienes"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=19">
 <div class="w">
 <p class="lbl">— Lo que recibes</p>
 <div class="hd"><p class="big">Reportes accionables: la IA los arma, el criterio de negocio decide</p><div><p class="lead">Reportes conectados a los datos reales de tu empresa y apoyados en IA, para que la conversación pase de «¿de dónde salió esa cifra?» a «¿qué hacemos con ella?». No entregamos solo gráficos: cada indicador queda definido, la notación es la misma en todo el informe y cada desviación termina en una acción con responsable y fecha.</p></div></div>
@@ -367,10 +377,10 @@
 </div></div>
 </template></div>
 <!-- 5. TABLERO -->
-<div class="ibh " id="tablero"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=18">
+<div class="ibh " id="tablero"><template shadowrootmode="open"><link rel="stylesheet" href="/css/ibcs.css?v=19">
 <div class="w frame" style="padding:0;max-width:1208px">
 <header><div class="w">
-<div class="brand"><span class="fcb"><img src="/assets/images/fincash-logo.png" alt="FinCash" width="115" height="46"></span><div><div class="h1">Reporte accionable</div><small>Arquitecto Financiero · Demostración</small></div></div>
+<div class="brand"><span class="fcb"><img src="/assets/images/logo-icon.png" alt="Arquitecto Financiero" width="75" height="46"></span><div><div class="h1">Reporte accionable</div><small>Arquitecto Financiero · Demostración</small></div></div>
 <div class="ctl">
 <select id="fs" aria-label="Sede"></select><select id="fp" aria-label="Período"></select>
 <select id="fr" aria-label="Comparar contra"><option value="pl">AC vs Presupuesto (PL)</option><option value="py">AC vs Año anterior (PY)</option></select>
@@ -389,6 +399,8 @@
 <div id="boxc" hidden><div class="scroll"><div class="wide" id="wf"></div></div><p class="note" id="n2"></p></div></div></section>
 <section class="sec" id="t3"><h2>3. Evolución mensual de ingresos</h2>
 <div class="card"><p class="msg" id="m3"></p><div class="who" id="s3"></div><div class="scroll"><div style="min-width:560px" id="ch"></div></div></div></section>
+<button class="mas" id="bMas" type="button" aria-expanded="false" aria-controls="mas"><span>Ver el informe completo</span></button>
+<div id="mas" hidden>
 <section class="sec" id="t4"><h2>4. Lectura económica del período</h2><div class="three" id="lec"></div></section>
 <section class="sec" id="t5"><h2>5. Estado de resultados</h2>
 <div class="card"><p class="msg" id="m5"></p><div class="who" id="s5"></div><div class="scroll" id="tb"></div></div></section>
@@ -396,6 +408,7 @@
 <section class="sec" id="t7"><h2>7. Mapa de calor por sede y rubro</h2>
 <div class="card"><p class="msg" id="m7"></p><div class="who" id="s7"></div><div class="scroll" id="hm"></div></div></section>
 
+</div>
 <div class="ctab"><div><b>¿Quieres informes así en tu empresa?</b><span>Cuéntame cómo reportas hoy y te muestro cómo se vería con la norma internacional.</span></div><a class="cta" href="https://wa.me/573115998747" target="_blank" rel="noopener">Quiero mis informes así →</a></div>
 </main>
 </template></div>
@@ -407,13 +420,13 @@
 <section class="ley" id="banner-asesoria">
   <div class="wrap">
     <div class="ley-grid">
-      <span class="ley-logo"><img src="/assets/images/fincash-logo.png" alt="FinCash" width="220" height="88" loading="lazy"></span>
+      <canvas class="fig-svc" data-f="ramas" aria-hidden="true"></canvas>
       <div class="ley-txt rv">
         <h2>Entiende tu plata antes de que se acabe el mes</h2>
         <p>Cada mes sin entender tus finanzas puede costarte intereses que no tenías que pagar. <b>Aprende a mirar tu plata como dueño, no como quien la ve pasar.</b> Revisamos ingresos, deudas y hábitos, y sales con un diagnóstico claro. Lo que aprendes con un gasto te sirve después para una deuda, tu crédito de vivienda y tu ahorro.</p><div class="queda"><b>Te queda:</b><ul><li>Tu plan de acción a 90 días, para saber qué hacer primero con tu plata.</li></ul></div>
         <p class="fine">Los resultados dependen de cada caso y del compromiso con el plan.</p>
       </div>
-      <div><a class="btn btn-lg" style="background:#fff;color:var(--emerald)" href="https://calendly.com/rafaelmauricio-ra/finanzas-al-dia-feedback?month=2026-09" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg> Solicitar asesoría financiera</a></div>
+      <div><a class="btn btn-lg" style="background:#fff;color:var(--emerald)" href="https://calendly.com/rafaelmauricio-ra/finanzas-al-dia-feedback" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg> Solicitar asesoría financiera</a></div>
     </div>
   </div>
 </section>
@@ -421,7 +434,7 @@
 <section class="ley alt" id="banner-normas">
   <div class="wrap">
     <div class="ley-grid">
-      <span class="ley-ico" aria-hidden="true"><svg class="ic" style="width:46px;height:46px"><use href="#i-pie"/></svg></span>
+      <canvas class="fig-svc" data-f="informes" aria-hidden="true"></canvas>
       <div class="ley-txt rv">
         <h2>Que tu equipo decida, no descifre</h2>
         <p><b>Una capacidad que se multiplica en tu empresa.</b> Llevo tus informes a una notación común basada en IBCS. Tu equipo la aprende una vez y la aplica en cada área, sede y comité. Miramos cada desviación como dueños: cuánto pesa en la utilidad y la caja, qué se hace, quién responde y cuándo.</p><div class="queda"><b>Te queda:</b><ul><li>Un modelo semántico armado con el criterio de tu negocio: cada indicador definido y calculado igual.</li><li>Un instructivo de la metodología IBCS: qué hacer y qué no al preparar informes para decidir.</li></ul></div>
@@ -435,7 +448,7 @@
 <section class="ley" id="banner-ley-546">
   <div class="wrap">
     <div class="ley-grid">
-      <span class="ley-ico" aria-hidden="true"><svg class="ic" style="width:46px;height:46px"><use href="#i-house"/></svg></span>
+      <canvas class="fig-svc" data-f="hogar" aria-hidden="true"></canvas>
       <div class="ley-txt rv">
         <h2>Ley 546: revisa tu crédito hipotecario</h2>
         <p>En cada cuota pagas intereses y capital, y al comienzo los intereses suelen pesar mucho. Reviso tu extracto y tu tabla de amortización, y te muestro con los números de tu crédito si puedes reducir el plazo y cuánto.</p>
@@ -446,24 +459,10 @@
   </div>
 </section>
 
-<section class="ley alt hipo" id="banner-hiporiver">
+<section class="ley alt" id="banner-ley-insolvencia">
   <div class="wrap">
     <div class="ley-grid">
-      <span class="ley-logo" aria-hidden="true"><img src="/assets/images/hiporiver-logo.png" alt="" width="220" height="112" loading="lazy"></span>
-      <div class="ley-txt rv">
-        <h2>HipoRiver: entiende tu crédito hipotecario y decide mejor</h2>
-        <p>Quien no controla las finanzas de su casa le termina regalando la plata al banco, cuota tras cuota. HipoRiver convierte tus extractos en algo claro: cuánto pagas de capital y cuánto de intereses, qué pasa si abonas y cuánto tiempo te ahorras. Sin fórmulas ni tecnicismos, para que tomes las mejores decisiones sobre tu crédito. Instálala gratis en tu celular o computador, sin tienda de aplicaciones.</p>
-        <p class="fine">Herramienta orientativa; los resultados dependen de cada crédito y entidad.</p>
-      </div>
-      <div><a class="btn btn-lg" style="background:#fff;color:var(--emerald)" href="https://hiporiver.pages.dev/instalar.html" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg> Instalar HipoRiver gratis</a></div>
-    </div>
-  </div>
-</section>
-
-<section class="ley" id="banner-ley-insolvencia">
-  <div class="wrap">
-    <div class="ley-grid">
-      <span class="ley-ico" aria-hidden="true"><svg class="ic ic-s" style="width:46px;height:46px"><use href="#i-scale"/></svg></span>
+      <canvas class="fig-svc" data-f="nudo" aria-hidden="true"></canvas>
       <div class="ley-txt rv">
         <h2>Ley de Insolvencia: ordena tus deudas</h2>
         <p>Cuando las deudas superan lo que puedes pagar, contestar el teléfono angustia. Hay salida. Reviso contigo tu situación y te muestro con números las opciones del régimen de insolvencia (Ley 1564 de 2012, modificada por la Ley 2445 de 2025).</p>
@@ -474,6 +473,17 @@
   </div>
 </section>
 </div>
+<!-- APLICACIONES: cada una en su sección -->
+<section class="ap" id="fincash" aria-label="FinCash"><div class="ap-esc"><div class="ap-g">
+  <div class="ap-t"><div class="ap-cab"><p class="ap-seg">Aplicación FinCash</p><p class="ap-logo"><img src="/assets/images/fincash-logo.png" alt="FinCash"></p><h2>Tu plata, a la vista y explicada</h2></div><p class="ap-p">Tus tarjetas, cada movimiento clasificado y una asistente que te responde.</p>
+    <div class="ap-pie"><div class="ap-pasos" role="group" aria-label="Recorrido por FinCash"><button type="button"><b>Tarjetas y cuentas</b><span>Todos tus saldos en una pantalla.</span></button><button type="button"><b>Movimientos</b><span>Cada gasto, con su categoría.</span></button><button type="button"><b>Pau, tu asistente</b><span>Pregúntale por texto o por voz.</span></button></div><a class="btn" href="https://wa.me/573115998747?text=Hola+Rafael,+quiero+informaci%C3%B3n+sobre+FinCash." target="_blank" rel="noopener">Quiero saber de FinCash</a><small>Demostración con datos de ejemplo.</small></div></div>
+  <div class="ap-e" aria-hidden="true"><div class="ap-vis"><canvas class="ap-fig"></canvas></div><div class="ap-fono"></div></div>
+</div></div></section>
+<section class="ap" id="hiporiver" aria-label="HipoRiver"><div class="ap-esc"><div class="ap-g">
+  <div class="ap-t"><div class="ap-cab"><p class="ap-seg">Aplicación HipoRiver</p><p class="ap-logo"><img src="/assets/images/hiporiver-logo-ajustado.webp" alt="HipoRiver"></p><h2>Entiende tu crédito hipotecario y decide mejor</h2></div><p class="ap-p">Quien no controla las finanzas de su casa le termina regalando la plata al banco, cuota tras cuota. HipoRiver convierte tus extractos en algo claro. Sin fórmulas ni tecnicismos, para que tomes las mejores decisiones sobre tu crédito. Instálala gratis en tu celular o computador, sin tienda de aplicaciones.</p>
+    <div class="ap-pie"><div class="ap-pasos" role="group" aria-label="Recorrido por HipoRiver"><button type="button"><b>Tu crédito, claro</b><span>Cuánto pagas de capital y cuánto de intereses.</span></button><button type="button"><b>Movimientos</b><span>Cómo cambia cada cuota con el tiempo.</span></button><button type="button"><b>Simular</b><span>Qué pasa si abonas y cuánto tiempo te ahorras.</span></button></div><a class="btn" href="https://hiporiver.pages.dev/instalar.html" target="_blank" rel="noopener">Instalar HipoRiver gratis</a><small>Ejemplo: $120 millones, 12 % E.A., 15 años, sin seguros. Herramienta orientativa; los resultados dependen de cada crédito y entidad.</small></div></div>
+  <div class="ap-e" aria-hidden="true"><div class="ap-vis"><canvas class="ap-fig"></canvas></div><div class="ap-fono"></div></div>
+</div></div></section>
 <!-- 4. MÉTODO D-E-E-P -->
 <section class="sec s360 dark" id="metodo"><i class="sw-edge" aria-hidden="true"></i>
   <div class="bgfx"><div class="blob b1" style="opacity:.25;top:-200px"></div><div class="blob b2" style="opacity:.3;left:auto;right:-160px;top:40%"></div></div>
@@ -489,7 +499,7 @@
           <p class="p-phase" id="pPhase">Fase D · Delimitar</p>
           <p class="p-title" id="pTitle">Definir</p>
           <div class="p-bar"><i id="pBar"></i></div>
-          <div class="p-depth"><span>Superficie</span><span>Raíz del problema</span></div>
+          <div class="p-depth"><span>Superficie</span><span>Raíz del problema</span></div><canvas id="figMet" aria-hidden="true"></canvas>
         </div>
         <div class="pasos" id="pasos" role="list">
           <span class="line" aria-hidden="true"></span>
@@ -569,7 +579,7 @@
     </div>
   </div>
   <div class="nota nota-solo rv">
-    <div><p class="clave">Mañana tendrás otra decisión por tomar: ¿la tomarás con <mark>datos</mark> o con suerte?</p></div>
+    <div><p class="clave">Mañana tendrás otra decisión por tomar: ¿la tomarás con <mark>datos</mark> o con suerte?</p><a class="btn btn-lg btn-em cta-fin" href="https://wa.me/573115998747?text=Hola+Rafael,+quiero+implementar+informes+con+la+norma+internacional+de+comunicaci%C3%B3n+empresarial" target="_blank" rel="noopener">Quiero mis informes así <svg class="ic" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>
   </div>
   </div>
 </section>
@@ -584,7 +594,7 @@
         <a href="#top" aria-label="Arquitecto Financiero, inicio"><img class="logo-full" src="/assets/images/logo-full.png" alt="Logotipo Arquitecto Financiero" width="150" height="134" loading="lazy"></a>
       </div>
       <nav aria-label="Secciones"><h3>Secciones</h3><ul>
-        <li><a href="#servicios">Servicios</a></li><li><a href="#metodo">Método D-E-E-P</a></li><li><a href="#academia">Academia</a></li><li><a href="#sobre-rafael">Sobre Rafael</a></li></ul></nav>
+        <li><a href="#servicios">Servicios</a></li><li><a href="#fincash">FinCash</a></li><li><a href="#hiporiver">HipoRiver</a></li><li><a href="#metodo">Método D-E-E-P</a></li><li><a href="#academia">Academia</a></li><li><a href="#sobre-rafael">Sobre Rafael</a></li><li><a href="#preguntas">Preguntas</a></li></ul></nav>
       <div><h3>Contacto</h3><ul>
         <li><a href="https://wa.me/573115998747" target="_blank" rel="noopener"><svg class="ic"><use href="#i-wa"/></svg> (+57) 311 599 8747</a></li>
         <li><a href="https://www.tiktok.com/@rafaelmrivera" target="_blank" rel="noopener"><svg class="ic"><use href="#i-tt"/></svg> @rafaelmrivera</a></li>

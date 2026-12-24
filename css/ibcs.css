@@ -401,3 +401,7 @@ tbody tr{transition:background .15s}tbody tr:hover td{background:#F1FBF4;filter:
 .leg>div{transition:translate .35s cubic-bezier(.2,.7,.2,1),scale .35s cubic-bezier(.2,.7,.2,1),box-shadow .35s}
 .leg>div:hover{translate:0 -4px;scale:1.006;box-shadow:0 22px 44px -22px rgba(4,33,15,.45)}
 @media(prefers-reduced-motion:reduce){.leg>div:hover{translate:none;scale:none}}
+
+#mg i.s-py,#mg .ley i.s-py{background:#c9c9c9;border:0}
+.mas{display:block;margin:26px auto 8px;font:700 15px 'Public Sans',sans-serif;color:#04210F;background:#4ADE80;border:0;border-radius:99px;padding:15px 28px;min-height:48px;cursor:pointer}.mas:hover{background:#7af0a3}#mas[hidden]{display:none}
+@media(max-width:520px){.kg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;-webkit-overflow-scrolling:touch}.kg>*{flex:0 0 82%;scroll-snap-align:start}}
