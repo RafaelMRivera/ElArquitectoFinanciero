@@ -387,7 +387,7 @@ if(document.readyState==='complete')initLenis();else document.addEventListener('
 (function(){
   var d=document,$$=function(s,r){return [].slice.call((r||d).querySelectorAll(s))};
   if(!(window.CSS&&CSS.supports&&CSS.supports('animation-timeline','view()')))return;
-  var map=[['top','Inicio'],['por-que','Por qué IBCS'],['reflexion','Tu decisión'],['obtienes','Lo que recibes'],['tablero','Tablero'],['servicios','Servicios'],['fincash','FinCash'],['hiporiver','HipoRiver'],['metodo','Método D-E-E-P'],['academia','Academia'],['sobre-rafael','Sobre Rafael'],['preguntas','Preguntas']];
+  var map=[['top','Inicio'],['por-que','Por qué IBCS'],['servicios','Servicios'],['fincash','FinCash'],['hiporiver','HipoRiver'],['reflexion','Tu decisión'],['obtienes','Lo que recibes'],['tablero','Tablero'],['metodo','Método D-E-E-P'],['academia','Academia'],['sobre-rafael','Sobre Rafael'],['preguntas','Preguntas']];
   var rail=d.getElementById('rail');if(!rail)return;
   var links={},html='';
   map.forEach(function(m){if(d.getElementById(m[0]))html+='<a href="#'+m[0]+'" data-id="'+m[0]+'" aria-label="'+m[1]+'"><span>'+m[1]+'</span></a>'});
